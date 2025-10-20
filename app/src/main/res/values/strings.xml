@@ -1,5 +1,5 @@
 <resources>
     <string name="app_name" translatable="false">Practica_3</string>
-    <string name="boton_cancelar" translatable="false"> Cancelar</string>
-    <string name="boton_continuar" translatable="false">Continuar</string>
+    <string name="boton_cancelar"> Cancelar</string>
+    <string name="boton_continuar">Continuar</string>
 </resources>
